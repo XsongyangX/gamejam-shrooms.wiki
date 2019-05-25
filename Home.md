@@ -1,4 +1,6 @@
 Welcome to the gamejam-shrooms wiki!
 
-[* Gameplay Overview](https://github.com/XsongyangX/gamejam-shrooms/wiki/Tuiles)
-* Tuiles
+Catégories:
+
+[Gameplay Overview](https://github.com/XsongyangX/gamejam-shrooms/wiki/Gameplay)
+[Tuiles](https://github.com/XsongyangX/gamejam-shrooms/wiki/Tuiles)
